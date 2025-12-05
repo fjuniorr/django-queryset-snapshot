@@ -1,0 +1,16 @@
+[project]
+name = "snapshot"
+version = "0.0.0-9001"
+description = "Snapshot based exploration of object state"
+readme = "README.md"
+dependencies = [
+  'Django',
+  'rich',
+  'deepdiff'
+]
+[dependency-groups]
+dev = ["build"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
